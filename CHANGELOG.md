@@ -4,6 +4,15 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- Test suite errored at setup with the newest dependencies: `habluetooth` 10 removed
+  `habluetooth.util.recover_adapter`, which the test plugin's Bluetooth fixture patched.
+  `tests/conftest.py` now overrides that fixture without the removed patch. Shipped code is
+  unchanged.
+
 ## [0.1.2] - 2026-11-07
 
 ### Added
